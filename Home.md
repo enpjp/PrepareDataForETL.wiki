@@ -21,3 +21,9 @@ or to overwrite existing data
 
 `usethis::use_data(spider.data, overwrite = TRUE)`
 
+When renaming names use the following base package code:
+
+    make.names(names(spider.data))
+
+This returns a list of valid names
+
