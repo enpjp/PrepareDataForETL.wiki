@@ -1,7 +1,9 @@
 Welcome to the PrepareDataForETL wiki!
 
-A few points when developing a package:
+A few points when developing a package.
 
-`library(devtools)
+Load these libraries:
 
- library(roxygen2)`
+`library(devtools)`
+
+`library(roxygen2)`
