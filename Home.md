@@ -7,3 +7,17 @@ Load these libraries:
 `library(devtools)`
 
 `library(roxygen2)`
+
+When setting up data in a package:
+
+`devtools::use_data_raw()`
+
+Put the raw data in the data-raw directory which is ignored during build.
+
+To save data to the data directory:
+`usethis::use_data(spider.data)`
+
+or to overwrite existing data
+
+`usethis::use_data(spider.data, overwrite = TRUE)`
+
