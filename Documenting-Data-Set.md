@@ -9,7 +9,7 @@ Create a R script with the same name as the data
     #' \describe{
     #'   \item{price}{price, in US dollars}
     #'   \item{carat}{weight of the diamond, in carats}
-    #'   ...
+    #'   ... get error if you do not do all fields.
     #' }
     #' @source \url{http://www.diamondse.info/}
     "diamonds"
