@@ -19,3 +19,9 @@ If the screen prompts you to enter a password, please enter your Mac's user pass
 Run:
 
     brew install texinfo
+
+To actually create the manual the following command needs to be typed into the ****terminal**** not the ****console****. Make sure the directory PrepareDataForETL is in the working directory.
+
+    R CMD Rd2pdf PrepareDataForETL
+
+This will make the manual in the directory above the package.
