@@ -1,4 +1,6 @@
-# Install texinfo on Mac OSX
+Creating a manual using R on the Mac now requires texinfo
+
+## Install texinfo on Mac OSX
 
 App name: texinfo
 
