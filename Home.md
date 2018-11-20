@@ -15,6 +15,7 @@ When setting up data in a package:
 Put the raw data in the data-raw directory which is ignored during build.
 
 To save data to the data directory:
+
    usethis::use_data(spider.data)
 
 or to overwrite existing data
