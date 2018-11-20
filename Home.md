@@ -10,7 +10,7 @@ Load these libraries:
 
 When setting up data in a package:
 
-`devtools::use_data_raw()`
+    devtools::use_data_raw()
 
 Put the raw data in the data-raw directory which is ignored during build.
 
