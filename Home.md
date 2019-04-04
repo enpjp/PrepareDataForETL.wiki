@@ -26,6 +26,9 @@ Install PrepareDataForETL
 
     install_github("enpjp/PrepareDataForETL")
 
+And then:
+     library(PrepareDataForETL)
+
 ## Using R studio
 If you complete the install without errors then you will be able to create "markdown" files using my templates by going to:
 
