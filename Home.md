@@ -25,3 +25,13 @@ Load devtools. (The use of the quotes is different for install and library):
 Install PrepareDataForETL
 
     install_github("enpjp/PrepareDataForETL")
+
+## Using R studio
+If you complete the install without errors then you will be able to create "markdown" files using my templates by going to:
+
+
+File >> New file >> R Markdown... In the dialogue that opens select "From Template".
+
+You may have to select a directory to same the file.
+
+The final step will be to use the "Knit" button and you will end up with a nicely formatted PDF.
