@@ -37,6 +37,14 @@ If you complete the install without errors then you will be able to create "mark
 
 File >> New file >> R Markdown... In the dialogue that opens select "From Template".
 
-You may have to select a directory to same the file.
+Select a directory to same the file and give it a name. This is important as this test also saves some image files.
 
-The final step will be to use the "Knit" button and you will end up with a nicely formatted PDF.
+The final step is to use the "Knit" button and all being you will end up with a nicely formatted PDF.
+
+## Results
+
+If you have ended up with a PDF and some saved images in a subdirectory called images, then the test has been successful! You have analysed the built in package data. 
+
+## Next steps
+
+The next steps will be to design templates that are user friendly and require much less skill to modify.
