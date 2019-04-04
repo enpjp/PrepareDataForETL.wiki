@@ -43,7 +43,7 @@ Look for: "01: A demonstration template" and select it. You system may also have
 
 Select a directory to save the file and give it a name. This is important as this test also saves some image files.
 
-The final step is to use the "Knit" button and all being you will end up with a nicely formatted PDF.
+The final step is to use the "Knit" button and all being well you will end up with a nicely formatted PDF.
 
 ## Results
 
