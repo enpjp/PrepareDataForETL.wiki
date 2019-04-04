@@ -27,3 +27,7 @@ When renaming names use the following base package code:
     names(spider.data) <- make.names(names(spider.data))
 
 This returns a list of valid names
+
+Update documentation
+
+    devtools::document()
