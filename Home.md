@@ -6,7 +6,7 @@ https://www.rstudio.com/products/rstudio/download/
 
 The free version is fine.
 
-You will need to cut and paste  the code snippets below in the R console .
+You will need to cut and paste  the code snippets below in the R console in RStudio.
 
 ## First steps
 If you have not updated R in a while update all your installed packages. This may take a while so get it to update all.
