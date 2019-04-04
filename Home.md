@@ -49,7 +49,7 @@ If you have ended up with a PDF and some saved images in a subdirectory called i
 
 ## Next steps
 
-The next steps will be to design templates that are user friendly and require much less skill to modify.
+The next steps will be to design templates that are user friendly and work with your data. This template can be modified, but you will need to be carefull. 
 
 ## Removing package software
 To delete the package from your system use:
