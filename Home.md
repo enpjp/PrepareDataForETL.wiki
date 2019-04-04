@@ -16,6 +16,7 @@ If you have not updated R in a while update all your installed packages. This ma
 ## Next
 
 Install devtools:
+
      install.packages("devtools")
 
 Load devtools. (The use of the quotes is different for install and library):
@@ -27,6 +28,7 @@ Install PrepareDataForETL
     install_github("enpjp/PrepareDataForETL")
 
 And then:
+
      library(PrepareDataForETL)
 
 ## Using R studio
