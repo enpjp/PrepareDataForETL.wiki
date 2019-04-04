@@ -41,7 +41,7 @@ File >> New file >> R Markdown... In the dialogue that opens select "From Templa
 
 Look for: "01: A demonstration template" and select it. You system may also have other templates loaded as well. This one is marked as belonging to _PrepareDataForETL_.
 
-Select a directory to same the file and give it a name. This is important as this test also saves some image files.
+Select a directory to save the file and give it a name. This is important as this test also saves some image files.
 
 The final step is to use the "Knit" button and all being you will end up with a nicely formatted PDF.
 
