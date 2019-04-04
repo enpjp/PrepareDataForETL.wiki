@@ -31,6 +31,8 @@ And then:
 
      library(PrepareDataForETL)
 
+Repeating these two steps will download any new updates from the remote file store.
+
 ## Using R studio
 If you complete the install without errors then you will be able to create "markdown" files using my templates by going to:
 
@@ -48,3 +50,8 @@ If you have ended up with a PDF and some saved images in a subdirectory called i
 ## Next steps
 
 The next steps will be to design templates that are user friendly and require much less skill to modify.
+
+## Removing package software
+To delete the package from your system use:
+
+    remove.packages("PrepareDataForETL")
