@@ -1,30 +1,27 @@
 Welcome to the PrepareDataForETL wiki!
 
-A few points when developing a package.
+# How to install this package
+This package is currently designed to work with RStudio which can be downloaded from:
+https://www.rstudio.com/products/rstudio/download/
 
-Load these libraries:
+The free version is fine.
 
-`library(devtools)`
+You will need to cut and paste  the code snippets below in the R console .
 
-`library(roxygen2)`
+## First steps
+If you have not updated R in a while update all your installed packages. This may take a while so get it to update all.
 
-When setting up data in a package:
+   update.packages(ask = FALSE)
 
-    devtools::use_data_raw()
+## Next
 
-Put the raw data in the data-raw directory which is ignored during build.
+Install devtools:
+    install.packages("devtools")
 
-To save data to the data directory:
+Load devtools. (The use of the quotes is different for install and library):
 
-    usethis::use_data(spider.data)
+   library(devtools)
 
-or to overwrite existing data
+Install PrepareDataForETL
 
-    usethis::use_data(spider.data, overwrite = TRUE)
-
-When renaming names use the following base package code:
-
-    names(spider.data) <- make.names(names(spider.data))
-
-This returns a list of valid names
-
+   install_github("enpjp/PrepareDataForETL")
