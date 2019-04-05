@@ -1,4 +1,4 @@
-## A note for Mac users
+## Package errors
 
 If you are sharp eyed you will notice in the video that the package "cluster" does not update correctly on my Mac at this time. Repeating the process but using the binary version by answering no to the question about compiling works fine. A search on the internet will reveal that mac users need to load some additional tools not included by the update process from the following site to correct this issue.
 
