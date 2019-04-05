@@ -12,18 +12,12 @@ You will need to cut and paste  the code snippets below in the R console in RStu
 
 The is a YouTube video of these instructions being used on a Mac at: [Go to YouTube Video](https://youtu.be/XMLLHJ3ZCuw)
 
+[A note for Mac users.](https://github.com/enpjp/PrepareDataForETL/wiki/A-note-for-Mac-users)
+
 ## First steps
 If you have not updated R in a while update all your installed packages. This may take a while so get it to update all.
 
      update.packages(ask = FALSE)
-
-## A note for Mac users
-
-If you are sharp eyed you will notice in the video that the package "cluster" does not update correctly on my Mac at this time. Repeating the process but using the binary version by answering no to the question about compiling works fine. A search on the internet will reveal that mac users need to load some additional tools not included by the update process from the following site to correct this issue.
-[https://cran.r-project.org/bin/macosx/tools/](https://cran.r-project.org/bin/macosx/tools/)
-You will probably need to reboot your system for them to be completely installed.
-
-Every operating system has its quirks and you should pay attention to installation notes from authoritative sources to help resolve problems, which fortunately are few and far between with R.
 
 ## Next
 
