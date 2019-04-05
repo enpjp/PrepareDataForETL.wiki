@@ -8,6 +8,10 @@ The free version is fine.
 
 You will need to cut and paste  the code snippets below in the R console in RStudio.
 
+## Support video
+
+The is a YouTube video of these instructions being used on a Mac at: [Go to YouTube Video](https://youtu.be/XMLLHJ3ZCuw)
+
 ## First steps
 If you have not updated R in a while update all your installed packages. This may take a while so get it to update all.
 
