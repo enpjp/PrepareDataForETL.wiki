@@ -14,3 +14,4 @@ A full installation of R will require additional packages to get full functional
 * Pandoc enables options to convert output files into many formats so is highly recommended. Download and install from [https://pandoc.org/installing.html](https://pandoc.org/installing.html).
 * RStudio is a handy interface to R. Download and install it from [https://www.rstudio.com/products/rstudio/download/](https://www.rstudio.com/products/rstudio/download/).
 
+If you managed to install this software without errors you are good to go!
