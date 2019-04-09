@@ -10,8 +10,6 @@ The free version is fine.
 
 A full installation of R is required. see these [instructions](https://github.com/enpjp/PrepareDataForETL/wiki/A-note-for-Windows-users) on how to do this. If you have missed out any of these steps you will probably get errors.
 
-You will need to cut and paste  the code snippets below in the R console in RStudio.
-
 ## Support video
 
 The is a YouTube video of these instructions being used on a Mac at: [Go to YouTube Video](https://youtu.be/XMLLHJ3ZCuw)
@@ -19,6 +17,9 @@ The is a YouTube video of these instructions being used on a Mac at: [Go to YouT
 [A note for Mac users.](https://github.com/enpjp/PrepareDataForETL/wiki/A-note-for-Mac-users)
 
 ## First steps
+
+You will need to cut and paste  the code snippets below in the R console in RStudio.
+
 If you have not updated R in a while update all your installed packages. This may take a while so get it to update all.
 
      update.packages(ask = FALSE)
