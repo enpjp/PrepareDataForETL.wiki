@@ -6,6 +6,10 @@ https://www.rstudio.com/products/rstudio/download/
 
 The free version is fine.
 
+## Windows users
+
+A full installation of R is required. see these [instructions](https://github.com/enpjp/PrepareDataForETL/wiki/A-note-for-Windows-users) on how to do this. If you have missed out any of these steps you will probably get errors.
+
 You will need to cut and paste  the code snippets below in the R console in RStudio.
 
 ## Support video
