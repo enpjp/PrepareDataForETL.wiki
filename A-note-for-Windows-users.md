@@ -6,7 +6,7 @@ Only ever get the official latest release from: [https://cran.r-project.org/bin/
 
 ## The Windows toolset
 
-A full installation of R on Windows will require additional packages to get full functionality. These are needed to install packages such as PrepareDataForETL, so it is worth the effort. Full instructions may be found at [https://cran.r-project.org/doc/manuals/R-admin.html#The-Windows-toolset](https://cran.r-project.org/doc/manuals/R-admin.html#The-Windows-toolset), but the following is a step by step list of the packages needed.
+A full installation of R on Windows will require additional packages to get full functionality. These are needed to install packages such as PrepareDataForETL, so it is worth the effort. Full instructions may be found at [https://cran.r-project.org/doc/manuals/R-admin.html#The-Windows-toolset](https://cran.r-project.org/doc/manuals/R-admin.html#The-Windows-toolset), but the following is a step by step list of the process.
 
 
 1. Install R.exe from [https://cran.r-project.org/bin/windows/base/](https://cran.r-project.org/bin/windows/base/)
