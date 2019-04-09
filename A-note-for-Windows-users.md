@@ -2,7 +2,7 @@ R may be run on almost any platform. The author used MacOS and Linux, so has not
 
 ## Downloading R
 
-Get the official latest release from: [https://cran.r-project.org/bin/windows/base/](https://cran.r-project.org/bin/windows/base/)
+Only ever get the official latest release from: [https://cran.r-project.org/bin/windows/base/](https://cran.r-project.org/bin/windows/base/). Do not trust other sources.
 
 ## The Windows toolset
 
