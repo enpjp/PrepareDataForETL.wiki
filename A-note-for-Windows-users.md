@@ -9,3 +9,5 @@ Get the official latest release from: [https://cran.r-project.org/bin/windows/ba
 A full installation of R will require additional packages to get full functionality. These are needed to install packages such as PrepareDataForETL, so it is worth the effort. Full instructions may be found at [https://cran.r-project.org/doc/manuals/R-admin.html#The-Windows-toolset](https://cran.r-project.org/doc/manuals/R-admin.html#The-Windows-toolset), but the following is a step by step list of the packages needed.
 
 * Download rtools.exe from [https://cran.r-project.org/bin/windows/Rtools/](https://cran.r-project.org/bin/windows/Rtools/) and install.
+* Download MiKTeX (LaTeX) from [https://miktex.org/howto/install-miktex](https://miktex.org/howto/install-miktex) and install. Allow MiKTeX to install required packages without asking.
+* Download the latest version of Inno Setup installer marked unicode from [http://jrsoftware.org/isdl.php#stable](http://jrsoftware.org/isdl.php#stable)and install.
