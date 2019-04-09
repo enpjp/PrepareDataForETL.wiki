@@ -11,3 +11,6 @@ A full installation of R will require additional packages to get full functional
 * Download rtools.exe from [https://cran.r-project.org/bin/windows/Rtools/](https://cran.r-project.org/bin/windows/Rtools/) and install.
 * Download MiKTeX (LaTeX) from [https://miktex.org/howto/install-miktex](https://miktex.org/howto/install-miktex) and install. Allow MiKTeX to install required packages without asking by selecting the option when asked.
 * Download the latest version of Inno Setup installer marked unicode from [http://jrsoftware.org/isdl.php#stable](http://jrsoftware.org/isdl.php#stable) and install.
+* Pandoc enables options to convert output files into many formats so is highly recommended. Download and install from [https://pandoc.org/installing.html](https://pandoc.org/installing.html).
+* RStudio is a handy interface to R. Download and install it from [https://www.rstudio.com/products/rstudio/download/](https://www.rstudio.com/products/rstudio/download/).
+
