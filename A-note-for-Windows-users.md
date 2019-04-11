@@ -1,4 +1,12 @@
-R may be run on almost any platform. The author used MacOS and Linux, so has not tried these instructions for Windows. These links are to **Official CRAN sources** so should be authoritative.
+R may be run on almost any platform. The author uses MacOS and Linux, and has also tried these instructions on Windows 10. 
+
+Some blogs report that getting a full installation of R and RStudio on Windows is difficult. This is not the case. It is tedious, but easy. You need to install a suite of software, rather than a single application which packages all the elements for you. Follow the steps in the order that they are given, and it will work.
+
+This YouTube video of the process shows each step in the process:
+
+[https://youtu.be/2CgiWJrBKUw](https://youtu.be/2CgiWJrBKUw)
+
+Always start by downloading the software and saving it locally. A good idea is to place the downloads in numbers folders as in the video. This will help to make the process orderly. 
 
 ## Downloading R
 
@@ -7,7 +15,6 @@ Only ever get the official latest release from: [https://cran.r-project.org/bin/
 ## The Windows toolset
 
 A full installation of R on Windows will require additional packages to get full functionality. These are needed to install packages such as PrepareDataForETL, so it is worth the effort. Full instructions may be found at [https://cran.r-project.org/doc/manuals/R-admin.html#The-Windows-toolset](https://cran.r-project.org/doc/manuals/R-admin.html#The-Windows-toolset), but the following is a step by step list of the process.
-
 
 1. Install R.exe from [https://cran.r-project.org/bin/windows/base/](https://cran.r-project.org/bin/windows/base/)
 1. Download rtools.exe from [https://cran.r-project.org/bin/windows/Rtools/](https://cran.r-project.org/bin/windows/Rtools/) and install.
