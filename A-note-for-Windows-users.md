@@ -6,7 +6,7 @@ This YouTube video of the process shows each step in the process:
 
 [https://youtu.be/2CgiWJrBKUw](https://youtu.be/2CgiWJrBKUw)
 
-Always start by downloading the software and saving it locally. A good idea is to place the downloads in numbers folders as in the video. This will help to make the process orderly. 
+Always start by downloading the software and saving it locally. A good idea is to place the downloads in sequentially numbered folders as in the video. This will help to make the process orderly. 
 
 ## Downloading R
 
