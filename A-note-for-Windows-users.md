@@ -1,6 +1,6 @@
 R may be run on almost any platform. The author uses MacOS and Linux, and has also tried these instructions on Windows 10. 
 
-Some blogs report that getting a full installation of R and RStudio on Windows is difficult. This is not the case. It is tedious, but easy. You need to install a suite of software, rather than a single application which packages all the elements for you. Follow the steps in the order that they are given, and it will work.
+Some blogs report that getting a full installation of R and RStudio on Windows is difficult. This is not the case. It is tedious, but easy. You need to install a suite of software, rather than a single application which packages all the elements for you. Follow the steps in the order that they are given below, and it will work.
 
 This YouTube video of the process shows each step in the process:
 
