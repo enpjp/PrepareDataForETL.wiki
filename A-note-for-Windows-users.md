@@ -8,6 +8,12 @@ This YouTube video of the process shows each step in the process:
 
 Always start by downloading the software and saving it locally. A good idea is to place the downloads in sequentially numbered folders as in the video. This will help to make the process orderly. 
 
+## Which version of software?
+The official Microsoft website can help you decide which version of software to use. The video shows installation on a 32-bit system because I expected users of older 32-bit systems to experience more problems that users of newer 64-bit systems.
+
+Check here for advice from Microsoft:
+[https://support.microsoft.com/en-gb/help/15056/windows-32-64-bit-faq](https://support.microsoft.com/en-gb/help/15056/windows-32-64-bit-faq)
+
 ## Installing R and RStudio on Window
 
 A full installation of R on Windows will require additional packages to get full functionality. These are needed to install packages such as PrepareDataForETL, so it is worth the effort. Full instructions may be found at [https://cran.r-project.org/doc/manuals/R-admin.html#The-Windows-toolset](https://cran.r-project.org/doc/manuals/R-admin.html#The-Windows-toolset), but the following is a step by step list of the process.
