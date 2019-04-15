@@ -1,5 +1,7 @@
 Welcome to the PrepareDataForETL wiki!
 
+Each update to the master branch is tested using the Travis CI (Continuous Integration) tool to give confidence that this custom package is working. 
+
 [![Build Status](https://travis-ci.com/enpjp/PrepareDataForETL.svg?branch=master)](https://travis-ci.com/enpjp/PrepareDataForETL)
 
 # How to install this package
