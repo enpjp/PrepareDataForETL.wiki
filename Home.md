@@ -1,5 +1,7 @@
 Welcome to the PrepareDataForETL wiki!
 
+[![Build Status](https://travis-ci.com/enpjp/PrepareDataForETL.svg?branch=master)](https://travis-ci.com/enpjp/PrepareDataForETL)
+
 # How to install this package
 This package is currently designed to work with RStudio which can be downloaded from:
 https://www.rstudio.com/products/rstudio/download/
