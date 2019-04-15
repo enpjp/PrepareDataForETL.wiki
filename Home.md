@@ -1,6 +1,6 @@
 Welcome to the PrepareDataForETL wiki!
 
-Each update to the master branch is tested using the [Travis CI](https://docs.travis-ci.com/)(Continuous Integration) tool and displays the automatically updated badge below to give confidence that this custom package is working. 
+Each update to the master branch is tested using the [Travis CI](https://docs.travis-ci.com/) (Continuous Integration) tool and displays the automatically updated badge below to give confidence that this custom package is working. 
 
 [![Build Status](https://travis-ci.com/enpjp/PrepareDataForETL.svg?branch=master)](https://travis-ci.com/enpjp/PrepareDataForETL)
 
