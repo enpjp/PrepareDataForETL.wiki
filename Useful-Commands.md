@@ -31,3 +31,8 @@ This returns a list of valid names
 Update documentation
 
     devtools::document()
+
+Create a skeleton directory for template
+
+    dir.create("inst/rmarkdown/templates/report/skeleton",
+    +            recursive = TRUE)
