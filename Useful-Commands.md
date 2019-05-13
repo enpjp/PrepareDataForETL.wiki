@@ -34,5 +34,4 @@ Update documentation
 
 Create a skeleton directory for template
 
-    dir.create("inst/rmarkdown/templates/report/skeleton",
-    +            recursive = TRUE)
+    dir.create("inst/rmarkdown/templates/report/skeleton", recursive = TRUE)
