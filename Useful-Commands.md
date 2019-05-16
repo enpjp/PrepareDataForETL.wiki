@@ -37,4 +37,4 @@ Create a skeleton directory for template
     dir.create("inst/rmarkdown/templates/report/skeleton", recursive = TRUE)
 
 Exclude directories from a package. This also works for check() despite what the online forums try to tell you!
-    usethis::use_build_ignore("inst/dev")
+     usethis::use_build_ignore("inst/dev")
