@@ -1,0 +1,1 @@
+Add packages to the DESCRIPTION file under Suggests: <package> the use :: to call the functions from that package. This is a much easier documentation workflow and minimises the unnecessary loading of functions from other packages.
